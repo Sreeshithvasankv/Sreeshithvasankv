@@ -1,54 +1,48 @@
-# 👋 Hi, I'm Sreeshith Vasan
+# Hi, I'm Sreeshith Vasan K V 👋
 
-🎓 AI & Data Science Student  
-💻 Passionate about Machine Learning, Deep Learning & Python  
-📊 Interested in Data Analytics, Visualization, and Real-World AI Projects  
-🚀 Open to Internships & Freelance Opportunities
+**Product Engineer at Nuvae**, building AI-powered healthcare software: LLM agents, RAG and structured data extraction for patient, encounter, contract and claim workflows. M.Tech student in Artificial Intelligence & Data Science at GEC Barton Hill, with 2+ years of earlier experience building SAP Business One ERP add-ons in C#.
 
----
+📍 Thiruvananthapuram, India · 🌐 [Portfolio](https://sreeshithvasankv.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/sreeshithvasankv) · 📧 sreeshithvasankv@gmail.com
 
-## 🧠 Skills
-- **Languages:** Python, SQL, C#, Java  
-- **AI/ML:** TensorFlow, Scikit-Learn, Pandas, NumPy  
-- **Data Viz:** Power BI, Matplotlib, Seaborn  
-- **Tools:** Git, GitHub, Jupyter Notebook  
-- **Databases:** MySQL, MS SQL, SAP HANA  
+## 🧠 Tech stack
 
----
+| Area | Tools |
+|---|---|
+| AI & LLMs | Agentic AI, LLM APIs, RAG, Tool Calling, Prompt Engineering, NLP |
+| ML & Deep Learning | PyTorch, TensorFlow/Keras, Scikit-Learn, OpenCV, Flower (Federated Learning) |
+| Backend | Python, FastAPI, Flask, Node.js, REST APIs, Celery |
+| Frontend | TypeScript, React, Next.js |
+| Databases | PostgreSQL, Prisma, MS SQL Server, SAP HANA, MySQL |
+| DevOps & Tools | Docker, Kubernetes, Git, n8n |
+| ERP | SAP Business One SDK (C#, .NET), Crystal Reports |
 
-## 🚀 Top Projects
+## 🚀 Featured projects
 
-### 🧠 Brain Tumor Classification (Deep Learning)
-CNN model to classify brain tumors with high accuracy.  
-**Tech:** Python, TensorFlow, NumPy, Matplotlib  
-🔗 *Repo link*
+### [📞 Phone AI Agent](https://github.com/Sreeshithvasankv/phone-ai-agent)
 
-### 📞 Phone AI Agent (Agentic AI)
-Real-time AI-powered phone call agent that answers calls,
-understands speech, and responds intelligently using Claude AI.  
-**Tech:** Python, Flask, Twilio, Claude AI (Anthropic), Cloudflare Tunnel  
-🔗 [phone-ai-agent](https://github.com/Sreeshithvasankv/phone-ai-agent)
+Real-time AI phone agent that answers calls, understands speech and responds using Claude, with multi-turn conversation and contextual memory.
 
-### 🌐 FedOps-Based Federated Learning with System Heterogeneity
-Extended implementation of the FedOps federated learning platform with
-additional experiments on data heterogeneity, different datasets, and
-varying class distributions across clients.  
-**Tech:** Python, PyTorch, TensorFlow, Flower (flwr), Docker, Kubernetes  
-🔗 [FedOps-Based-Federated-Learning](https://github.com/Sreeshithvasankv/FedOps-Based-Federated-Learning-with-system-hetrogenity)
+**Tech:** Python, Flask, Twilio, Claude API, Cloudflare Tunnel
 
-### 💡 SAP B1 Heat Treatment Add-on
-C# application integrated with SAP B1 to automate heat-treatment workflow.  
-**Tech:** C#, SAP Business One SDK  
-🔗 *Repo link*
+### [🌐 FedOps Federated Learning with System Heterogeneity](https://github.com/Sreeshithvasankv/FedOps-Based-Federated-Learning-with-system-hetrogenity)
 
----
+Federated learning on the FedOps and Flower platform for clients with different compute, memory and network conditions, with experiments on data heterogeneity, datasets and class distributions. Evaluates training performance, communication efficiency and convergence.
 
-## 📈 GitHub Stats
+**Tech:** Python, PyTorch, TensorFlow, Flower, Docker, Kubernetes
+
+### [🧠 Brain Tumor Detection](https://github.com/Sreeshithvasankv/BrainTumorDetection)
+
+MRI brain tumor classification with a CNN + Transformer model (MobileNetV2 with stacked Transformer encoders), data augmentation and an ablation study.
+
+**Tech:** Python, TensorFlow/Keras, OpenCV
+
+### ⚙️ SAP B1 Heat Treatment Add-on
+
+C# add-on for SAP Business One that automates heat-treatment workflows: process logging, quality checks and barcode generation. Client project.
+
+**Tech:** C#, SAP Business One SDK
+
+## 📈 GitHub stats
+
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sreeshithvasankv&show_icons=true&theme=dark)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sreeshithvasankv&layout=compact&theme=dark)
-
----
-
-## 📫 Connect With Me
-📧 Email: sreeshithvasankv@gmail.com  
-💼 LinkedIn: www.linkedin.com/in/sreeshith-vasan-k-v-19a8a6278
