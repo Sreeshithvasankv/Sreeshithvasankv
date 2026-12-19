@@ -41,8 +41,3 @@ MRI brain tumor classification with a CNN + Transformer model (MobileNetV2 with 
 C# add-on for SAP Business One that automates heat-treatment workflows: process logging, quality checks and barcode generation. Client project.
 
 **Tech:** C#, SAP Business One SDK
-
-## 📈 GitHub stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sreeshithvasankv&show_icons=true&theme=dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sreeshithvasankv&layout=compact&theme=dark)
